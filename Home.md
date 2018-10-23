@@ -1,28 +1,34 @@
-An index page with a picture of the final prototype and a short description:
-
-This code is a punching is a simple version of the famous Simon Says game. It is used  You can use it and improved it adding
-levels and everything you want to increase the difficulty!
-
-There are five buttons connected to A0, A1, A2, A3 and A4.
-The buttons from A0 to A3 are used to insert the right sequence while A4 to start the game.
-
-When a wrong sequence is inserted all the leds will blink for three time very fast otherwhise the
-inserted sequence is correct.
+INDEX
+1. Pictures of the final prototype
+2. Description
+3. Components used in the project
+4. Schematic diagram
+5. Flow diagram
+6. Video 
+7. Short reflection
 
 
-A components page with all the components used in the project
+2. Description
+This code is a is a simple version of the Simon Says game, which was installed into a punching bag. The user has to remember the sequence the punching bag shows him and repeat it. You can add levels to increase the difficulty.
+
+It works with five buttons connected to A0, A1, A2, A3 and A4, four of them are the ones where the user hits to insert the sequence, and the fifth one is a restart button.
+When a wrong sequence is inserted all the leds will blink three times very fast, otherwhise the inserted sequence is correct.
+
+3. Components
+
 Hardware needed:
 5x pushbuttons
-1x Blue led
-1x Yellow led
-1x Red led
-1x Green Led
+1x yellow led strip, for the four light circles 
 4x 1k resistors
 4x 10k resistors
-10x jumpers
+X x jumpers
 
-A schematic of the electrical connections, made with Fritzing, KiCad,
-Tinkercad, etc.
-A page with the flow diagram of your code
-A page with a short video showing how your project works
-A final page with a short reflection
+Material needed:
+1. 3 meters x black nylon 
+2. Black cotton thread
+
+4. Schematic diagram
+
+5. Flow diagram
+6. Video 
+7. Short reflection
