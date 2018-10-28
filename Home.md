@@ -20,10 +20,13 @@ When a wrong sequence is inserted all the leds will blink three times very fast,
 
 Hardware needed:
 5x pushbuttons
-1x yellow led strip, for the four light circles 
+1x red led
+1x green led
+1x blue led
+1x yellow led 
 4x 1k resistors
 4x 10k resistors
-X x jumpers
+14 x jumpers
 
 Material needed:
 1. 3 meters x black nylon 
