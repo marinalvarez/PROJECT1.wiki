@@ -49,6 +49,6 @@ This code is a is a simple version of the Simon Says game, which was installed i
 
 
 ### Video
-
+[GitHub](https://https://www.youtube.com/watch?v=IKTy6iemU7g&feature=youtu.be/))
 
 ### Short reflection
