@@ -4,7 +4,7 @@
 ### Pictures of the final prototype
 
 
-[Picture1](https://github.com/Picture1.JPG).
+[Picture1](https://github.com/marinalvarez/PROJECT1/blob/master/IMG_7734.JPG).
 
 
 ### Description
