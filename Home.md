@@ -5,7 +5,10 @@
 
 
 [Picture1](https://github.com/marinalvarez/PROJECT1/blob/master/IMG_7734.JPG).
+
 [Picture2](https://github.com/marinalvarez/PROJECT1/blob/master/Picture1.JPG).
+
+[Picture3](https://github.com/marinalvarez/PROJECT1/blob/master/editada.JPG).
 
 
 ### Description
